@@ -1,419 +1,98 @@
-ASR Dress Makers – Premium E-Commerce Website
+# ASR Dress Makers
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel"/>
-  <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge"/>
-</p><p align="center">
-  <b>A modern, responsive e-commerce website developed for ASR Dress Makers to establish a strong digital presence and provide customers with a seamless online shopping experience.</b>
+> Responsive e-commerce storefront and custom tailoring platform for **ASR Dress Makers** (Pallavaram, Chennai) — featuring product browsing, appointment booking, shopping cart, PDF invoice generation, WhatsApp ordering, and an admin panel.
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/jsPDF-2.5.1-red?style=for-the-badge" alt="jsPDF"/>
+  <img src="https://img.shields.io/badge/Vercel-Live-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
 </p>
----
 
-🌐 Live Demo
-
-Website: https://asr-dress-makers.vercel.app
-
+🔗 **Live Website:** [https://asr-dress-makers.vercel.app](https://asr-dress-makers.vercel.app)
 
 ---
 
-📖 Project Overview
+## 📖 Overview
 
-ASR Dress Makers is a premium tailoring and boutique business specializing in:
-
-👗 Bridal Wear
-
-✨ Designer Dresses
-
-🎉 Party Wear
-
-🧒 Kids Wear
-
-🧵 Custom Tailoring
-
-
-This project transforms the business from relying solely on social media into a professional digital storefront where customers can browse products, explore collections, and interact with the brand more efficiently.
-
+**ASR Dress Makers** is a multi-page static web storefront built to give a custom tailoring and boutique business in Chennai a polished digital presence. Customers can explore bridal wear, maxi dresses, party wear, designer collections, and matching outfits, book custom stitching appointments, manage their cart in the browser, download A4 PDF invoices, and place orders directly via WhatsApp.
 
 ---
 
-🎯 Objectives
+## ✨ Features
 
-Design a premium user interface
-
-Develop a responsive e-commerce website
-
-Display product collections professionally
-
-Build dynamic product pages
-
-Implement shopping cart functionality
-
-Develop an admin dashboard
-
-Improve online visibility
-
-Optimize for search engines
-
-Deploy the website publicly
-
-
+- **Home & Hero Showcase (`index.html`)** — Auto-rotating 6-slide hero banner, featured collections, splash screen, slide-over cart drawer, and floating quick-action links.
+- **Product Catalog (`products.html`, `products.js`, `data.js`)** — Merges predefined base catalog items with dynamically added admin products stored in `localStorage`.
+- **Product Details (`product.html`, `product.js`)** — Dynamic product detail view loaded via query parameter (`?id=...`).
+- **Custom Tailoring Services (`services.html`, `services.js`, `services.css`)** — Service booking form with input validation, unique `ASR-` booking ID generation, local persistence, and WhatsApp booking handoff.
+- **Shopping Cart (`cart.html`, `cart.js`)** — Add/remove/update items, live cart badge count, automatic total calculation, and `localStorage` persistence.
+- **Checkout & PDF Invoices (`checkout.html`, `orders.js`, `invoice.js`)** — Order summary, customer details form, payment method options (*Cash on Delivery*, *UPI*, *Cash at Store*), local order logging, WhatsApp order confirmation, and client-side A4 PDF invoice download via **jsPDF**.
+- **Admin Dashboard (`admin.html`, `admin.js`)** — Admin login view and order management panel backed by `localStorage`.
+- **SEO Ready** — Includes meta description/keywords, Open Graph & Twitter Card tags, canonical URL, Google Search Console verification, JSON-LD `ClothingStore` structured data, `robots.txt`, and `sitemap.xml`.
 
 ---
 
-✨ Features
-
-🏠 Home Page
-
-Hero Section
-
-Featured Collections
-
-Tailoring Services
-
-Responsive Navigation
-
-Footer
-
-
-
----
-
-🛍 Product Catalog
-
-Browse Products
-
-Category Filters
-
-Product Ratings
-
-Discount Display
-
-Dynamic Rendering
-
-
-
----
-
-📄 Product Details
-
-Each product contains:
-
-Multiple Images
-
-Product Description
-
-Pricing
-
-Ratings
-
-Reviews
-
-Sizes
-
-Stock Status
-
-Quantity Selector
-
-Add to Cart
-
-Buy Now
-
-Related Products
-
-
-
----
-
-🛒 Shopping Cart
-
-Add Products
-
-Remove Products
-
-Update Quantity
-
-Automatic Total Calculation
-
-LocalStorage Persistence
-
-
-
----
-
-⚙ Admin Dashboard
-
-Add Products
-
-Delete Products
-
-Update Products
-
-Dynamic Product Management
-
-
-
----
-
-🛠 Tech Stack
-
-Frontend
-
-HTML5
-
-CSS3
-
-JavaScript (ES6)
-
-
-Development Tools
-
-Visual Studio Code
-
-Git
-
-GitHub
-
-Chrome DevTools
-
-
-Storage
-
-Browser LocalStorage
-
-
-Deployment
-
-Vercel
-
-
-SEO
-
-Google Search Console
-
-Sitemap.xml
-
-Robots.txt
-
-Meta Tags
-
-Canonical URLs
-
-
-
----
-
-📂 Project Structure
-
-ASR-Dress-Makers/
-│
-├── index.html
-├── products.html
-├── product.html
-├── cart.html
-├── checkout.html
-├── admin.html
-│
-├── css/
-│   ├── style.css
-│   ├── products.css
-│   ├── cart.css
-│   └── responsive.css
-│
-├── js/
-│   ├── app.js
-│   ├── products.js
-│   ├── cart.js
-│   ├── admin.js
-│   └── storage.js
-│
-├── images/
-│
-├── sitemap.xml
-├── robots.txt
+## 📂 Project Structure
+
+```text
+asr-dress-makers/
+├── index.html          # Landing page with 6-slide hero & featured collections
+├── products.html       # Shop / product catalog page
+├── product.html        # Individual product details page
+├── services.html       # Custom tailoring services & appointment booking
+├── cart.html           # Shopping cart page
+├── checkout.html       # Order summary, WhatsApp ordering & PDF invoice trigger
+├── admin.html          # Admin login & order dashboard
+├── app.js              # Base + admin product rendering & category filtering
+├── data.js             # Predefined base product catalog data
+├── products.js         # Catalog page rendering & interaction logic
+├── product.js          # Product details page logic
+├── services.js         # Tailoring appointment validation & WhatsApp booking
+├── cart.js             # Cart drawer / page state management
+├── orders.js           # localStorage helpers for reading/saving orders
+├── invoice.js          # A4 PDF invoice generator (powered by jsPDF)
+├── admin.js            # Admin login, logout & order listing
+├── style.css           # Global glassmorphic & responsive styles
+├── services.css        # Services page styling
+├── robots.txt          # Search engine crawling rules
+├── sitemap.xml         # XML sitemap for indexing
 └── README.md
-
-
----
-
-🚀 Website Workflow
-
-Homepage
-      │
-      ▼
-Product Listing
-      │
-      ▼
-Product Details
-      │
-      ▼
-Add to Cart
-      │
-      ▼
-Shopping Cart
-      │
-      ▼
-Checkout
-
+```
 
 ---
 
-🧠 Challenges Solved
+## 🚀 Getting Started / Live Usage
 
-Dynamic Product Rendering
+### Live Site
+Visit **[asr-dress-makers.vercel.app](https://asr-dress-makers.vercel.app)** to browse the deployed storefront.
 
-Created reusable rendering functions for scalable product management.
+### Run Locally
+No build step or backend server is required:
 
+```bash
+git clone https://github.com/omarfarooq-cpu/asr-dress-makers.git
+cd asr-dress-makers
+```
 
----
+Open `index.html` in a modern browser (or serve with VS Code Live Server / `npx serve .`).
 
-Shopping Cart Persistence
-
-Implemented Browser LocalStorage to preserve user cart data after page refresh.
-
-
----
-
-Product Navigation Bug
-
-Identified and fixed a CSS ::after overlay that blocked click events using Chrome DevTools and pointer-events.
-
+> **Note:** Cart items, orders, bookings, and admin-added products are stored client-side in browser `localStorage`. PDF invoice generation uses the jsPDF `2.5.1` CDN script in `checkout.html`.
 
 ---
 
-Product Data Management
+## 🗺️ Roadmap Notes
 
-Separated predefined products from dynamically added products while maintaining consistent rendering.
-
-
----
-
-🔍 SEO Optimization
-
-Implemented:
-
-Meta Title
-
-Meta Description
-
-Robots.txt
-
-Sitemap.xml
-
-Canonical URLs
-
-Google Search Console Verification
-
-Search Indexing
-
-
+- Move product/order storage from `localStorage` to a backend database with proper server-side admin authentication.
+- Externalize shop contact configuration instead of hardcoding values in client scripts.
+- Add bundled local product imagery for items that reference `images/...` paths.
 
 ---
+## 👤 Author
 
-📱 Responsive Design
+**Mohamed Omar Farooq**  
+B.Tech ECE Student · CTO at Sha's Det™ · Chennai, India
 
-The website is optimized for:
-
-💻 Desktop
-
-💻 Laptop
-
-📱 Mobile
-
-📲 Tablet
-
-
-
----
-
-🧪 Testing
-
-Module	Status
-
-Home Page	✅
-Product Listing	✅
-Product Details	✅
-Shopping Cart	✅
-Checkout	✅
-Admin Dashboard	✅
-Responsive Design	✅
-SEO	✅
-Deployment	✅
-
-
-
----
-
-📈 Results
-
-Professional Online Presence
-
-Better Product Showcase
-
-Responsive User Experience
-
-Dynamic Product Management
-
-Public HTTPS Deployment
-
-Search Engine Ready
-
-Improved Customer Accessibility
-
-
-
----
-
-🔮 Future Improvements
-
-User Authentication
-
-Backend Integration
-
-MongoDB Database
-
-Payment Gateway
-
-Wishlist
-
-Order Tracking
-
-Email Notifications
-
-Inventory Management
-
-Customer Reviews
-
-Analytics Dashboard
-
-Admin Authentication
-
-
-👨‍💻 Developer
-
-Mohammed Omar Farooq
-
-Embedded Systems Engineer | Front-End Web Developer | UI Designer
-
-
-Connect With Me
-
-💼 LinkedIn: https://www.linkedin.com/in/mohamed-omar-farooq-693630300
-
-📧 Email: omarfarooqf2345@gmail.com
-
-🌍 Live Website: https://asr-dress-makers.vercel.app
-
-
-⭐ Support
-
-If you found this project helpful, please consider giving it a ⭐ Star on GitHub. It motivates me to build more real-world projects and share my learning with the developer community.
-
-📜 License
-
-This project was developed as a client project for ASR Dress Makers.
-
-© 2026 Mohammed Omar Farooq. All Rights Reserved.
-
-
+- 🌐 Portfolio: [farooqengineertech.netlify.app](https://farooqengineertech.netlify.app)
+- 💼 LinkedIn: [mohamed-omar-farooq-693630300](https://www.linkedin.com/in/mohamed-omar-farooq-693630300/)
+- 🐙 GitHub: [@omarfarooq-cpu](https://github.com/omarfarooq-cpu)
